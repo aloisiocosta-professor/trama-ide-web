@@ -13,4 +13,8 @@ O pacote Linux contém os fontes completos do aplicativo GTK atual e um instalad
 
 Não há sincronização em nuvem. Exporte seus projetos antes de limpar dados do aplicativo ou do navegador. Diagramas e código são editados separadamente.
 
+## Primeiro projeto sem dados reais
+
+Na [plataforma web](https://aloisiocosta-professor.github.io/trama-ide-web/), crie uma classe fictícia, exporte o JSON e reabra em **Projeto → Importar JSON**. Confira se a classe foi preservada. Para verificar a PWA, termine a primeira visita conectada e confirme a indicação do estado offline em **App** antes de repetir sem rede. Faça backup em JSON antes de limpar os dados do navegador. A edição/exportação web não testa a execução Java/TypeScript da edição Linux.
+
 A publicação do Pages usa a raiz da branch main. Para hospedar o ZIP web em outro servidor, extraia seus arquivos e sirva a pasta por HTTPS (ou localhost durante o desenvolvimento).
